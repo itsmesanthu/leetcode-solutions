@@ -3,17 +3,17 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        left=0
-        mid=0
-        right=len(nums)-1
-        while mid<=right:
-            if nums[mid]==0:
-                nums[mid],nums[left]=nums[left],nums[mid]
-                mid+=1
-                left+=1
-            elif nums[mid]==1:
-                mid+=1
+        l=0
+        m=0
+        r=len(nums)- 1
+        while m<=r:
+            if nums[m]==0:
+                 nums[m],nums[l]=nums[l],nums[m]
+                 m+=1
+                 l+=1
+            elif nums[m]==1:
+                m+=1
             else:
-                nums[mid],nums[right]=nums[right],nums[mid]
-                right-=1
+                nums[m],nums[r]=nums[r],nums[m]
+                r-=1
         return nums
