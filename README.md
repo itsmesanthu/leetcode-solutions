@@ -223,6 +223,7 @@ My LeetCode solutions and DSA practice in Python.
 | [0977-squares-of-a-sorted-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -322,6 +323,7 @@ My LeetCode solutions and DSA practice in Python.
 | [1832-check-if-the-sentence-is-pangram](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsmesanthu/leetcode-solutions/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
