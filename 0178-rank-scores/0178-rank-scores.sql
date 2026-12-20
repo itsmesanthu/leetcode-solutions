@@ -1,2 +1,1 @@
-SELECT SCORE AS score, (DENSE_RANK()OVER(ORDER BY SCORE DESC) ) as 'rank'
-FROM Scores;
+SELECT SCORE AS score ,(DENSE_RANK() OVER (ORDER BY SCORE DESC)) AS 'rank' from scores;
