@@ -289,6 +289,7 @@ My LeetCode solutions and DSA practice in Python.
 | [1683-invalid-tweets](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1683-invalid-tweets/) | Easy |
 | [1729-find-followers-count](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1729-find-followers-count/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1873-calculate-special-bonus](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1873-calculate-special-bonus/) | Easy |
