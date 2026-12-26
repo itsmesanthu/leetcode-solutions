@@ -90,6 +90,7 @@ My LeetCode solutions and DSA practice in Python.
 | [3364-minimum-positive-sum-subarray](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,6 +110,7 @@ My LeetCode solutions and DSA practice in Python.
 | [0442-find-all-duplicates-in-an-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0888-fair-candy-swap](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0888-fair-candy-swap/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -170,6 +172,7 @@ My LeetCode solutions and DSA practice in Python.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -477,6 +480,7 @@ My LeetCode solutions and DSA practice in Python.
 | [0412-fizz-buzz](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0415-add-strings/) | Easy |
 | [0832-flipping-an-image](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0832-flipping-an-image/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
