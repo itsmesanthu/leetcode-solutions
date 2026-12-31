@@ -84,6 +84,7 @@ My LeetCode solutions and DSA practice in Python.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1929-concatenation-of-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/itsmesanthu/leetcode-solutions/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -481,6 +482,7 @@ My LeetCode solutions and DSA practice in Python.
 | [0412-fizz-buzz](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0415-add-strings/) | Easy |
 | [0832-flipping-an-image](https://github.com/itsmesanthu/leetcode-solutions/tree/main/0832-flipping-an-image/) | Easy |
+| [1929-concatenation-of-array](https://github.com/itsmesanthu/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/itsmesanthu/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
